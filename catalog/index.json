@@ -1036,6 +1036,64 @@
     },
     {
       "schemaVersion": 2,
+      "id": "edit-prose",
+      "type": "skill",
+      "title": "Edit prose for clarity and voice",
+      "added": "2026-12-05",
+      "summary": "Revises drafts for their intended reader and checks that the edit preserves facts, uncertainty, obligations, and technical literals.",
+      "useWhen": "You have an existing draft to tighten, simplify, humanize, or copyedit without flattening its voice or changing its meaning.",
+      "tags": [
+        "documentation"
+      ],
+      "hosts": [
+        "any"
+      ],
+      "experimental": true,
+      "rating": {
+        "rubric": "human-v1",
+        "dimensions": {
+          "value": 3,
+          "dependability": 2,
+          "cognitiveEase": 3,
+          "control": 4,
+          "adoption": 4,
+          "compatibility": 4,
+          "upkeep": 4
+        },
+        "context": "Developers and maintainers editing existing documentation, release prose, procedures, or messages with meaning that must survive the edit.",
+        "baseline": "A direct copyediting request with the same draft, audience and house style.",
+        "review": "docs/reviews/2026-12-05-edit-prose.md",
+        "evidence": "reviewed",
+        "reviewed": "2026-12-05",
+        "notes": "A two-way meaning check addresses omissions and unsupported additions. Semantic fidelity still depends on the editor's judgment and the source material."
+      },
+      "source": {
+        "kind": "adapted",
+        "license": "MIT",
+        "author": "Agentic Catalog contributors",
+        "notes": "Independently written prose editing procedure inspired by STE80 Humanizer's structural and fidelity passes."
+      },
+      "inspiredBy": [
+        {
+          "title": "Dodaios's STE80 Humanizer",
+          "url": "https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/SKILL.md"
+        }
+      ],
+      "overlap": "Host writing guidance and a direct edit already handle ordinary cleanup. This skill adds explicit preservation of conditions, certainty and technical literals. Markdown Accessibility covers document structure and navigation, while Git Commit handles commit-message conventions.",
+      "related": [
+        "markdown-accessibility",
+        "git-commit"
+      ],
+      "score": 8,
+      "sourceUrl": "https://github.com/Dodaios/ste80-humanizer/blob/dc94757522792c4af70371a81a01465a6079ec28/SKILL.md",
+      "path": "entries/skills/edit-prose",
+      "files": [
+        "entries/skills/edit-prose/LICENSE.txt",
+        "entries/skills/edit-prose/SKILL.md"
+      ]
+    },
+    {
+      "schemaVersion": 2,
       "id": "emil-design-eng",
       "type": "skill",
       "title": "Interaction craft (Emil Kowalski)",
@@ -2463,9 +2521,9 @@
         },
         "context": "Designers and developers making a visual direction decision for an interface, page, deck, campaign, or identity.",
         "baseline": "Host frontend-design guidance or a direct request for a distinctive design using the same brief and assets.",
-        "review": "docs/reviews/2026-11-21-novel-design.md",
+        "review": "docs/reviews/2026-12-05-novel-design.md",
         "evidence": "reviewed",
-        "reviewed": "2026-11-21",
+        "reviewed": "2026-12-05",
         "notes": "Concrete material and comparable sketches make direction choices easier to inspect. Novelty and usability depend on the brief and the execution. Author review only."
       },
       "source": {
@@ -2489,6 +2547,10 @@
         },
         {
           "title": "Paul Bakaus’s Impeccable bolder guide"
+        },
+        {
+          "title": "mankidev's antialgorithm",
+          "url": "https://github.com/mankidev/antialgorithm/blob/573a3f0d07f40d5ed36ca72d6e36a3149e4edd59/SKILL.md"
         }
       ],
       "overlap": "Host frontend-design and the catalog’s frontend-design entry cover distinctive aesthetics and visual execution. Design Taste Frontend also develops subject-specific concepts and Impeccable explores variants and adjusts emphasis. This skill focuses on deriving an organizing idea from project material, borrowing a principle from a reference, and testing whether the idea carries through to the applied design. Design DNA is suited to transferring a supplied reference’s visual language into new work.",
@@ -2499,6 +2561,7 @@
         "design-dna"
       ],
       "score": 7.5,
+      "sourceUrl": "https://github.com/mankidev/antialgorithm/blob/573a3f0d07f40d5ed36ca72d6e36a3149e4edd59/SKILL.md",
       "path": "entries/skills/novel-design",
       "files": [
         "entries/skills/novel-design/LICENSE.txt",
@@ -2945,6 +3008,69 @@
       "files": [
         "entries/skills/react-component-composition/LICENSE.txt",
         "entries/skills/react-component-composition/SKILL.md"
+      ]
+    },
+    {
+      "schemaVersion": 2,
+      "id": "refine-interface",
+      "type": "skill",
+      "title": "Refine an existing interface",
+      "added": "2026-12-05",
+      "summary": "Diagnoses an existing screen against its main task, makes scoped refinements, and rechecks the same view and interaction.",
+      "useWhen": "An existing interface feels generic, cluttered, or awkward and you want concrete fixes or a scoped polish pass.",
+      "tags": [
+        "design",
+        "design-review",
+        "ux"
+      ],
+      "hosts": [
+        "any"
+      ],
+      "experimental": true,
+      "rating": {
+        "rubric": "human-v1",
+        "dimensions": {
+          "value": 3,
+          "dependability": 2,
+          "cognitiveEase": 3,
+          "control": 4,
+          "adoption": 3,
+          "compatibility": 3,
+          "upkeep": 4
+        },
+        "context": "Developers and designers refining an existing web or native screen within an established product.",
+        "baseline": "Direct frontend polish using the product's existing conventions and available browser or device tools.",
+        "review": "docs/reviews/2026-12-05-refine-interface.md",
+        "evidence": "reviewed",
+        "reviewed": "2026-12-05",
+        "notes": "The workflow ties changes to observed task friction and verifies them under comparable conditions. Runtime coverage depends on available tools, states and data."
+      },
+      "source": {
+        "kind": "adapted",
+        "license": "MIT",
+        "author": "Agentic Catalog contributors",
+        "notes": "Independently written workflow informed by unslop-anything's task-first review and targeted treatment."
+      },
+      "inspiredBy": [
+        {
+          "title": "Erkam Yaman's unslop-anything",
+          "url": "https://github.com/erkamyaman/unslop-anything/tree/26eb8bef4d701793f81ba5ed744ee8870d7418a1/skills/unslop-anything"
+        }
+      ],
+      "overlap": "UX Critique offers a deeper evidence-based diagnosis. Interface Review focuses on regressions introduced by a change. Impeccable offers a broader engine-backed refinement system, and Novel Design develops new visual directions. This entry guides a scoped before-and-after pass using available project tools.",
+      "related": [
+        "ux-critique",
+        "interface-review",
+        "impeccable",
+        "novel-design",
+        "human-interface-design"
+      ],
+      "score": 7.5,
+      "sourceUrl": "https://github.com/erkamyaman/unslop-anything/tree/26eb8bef4d701793f81ba5ed744ee8870d7418a1/skills/unslop-anything",
+      "path": "entries/skills/refine-interface",
+      "files": [
+        "entries/skills/refine-interface/LICENSE.txt",
+        "entries/skills/refine-interface/SKILL.md"
       ]
     },
     {

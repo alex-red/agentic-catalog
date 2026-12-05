@@ -1,0 +1,36 @@
+schemaVersion: 2
+id: refine-interface
+type: skill
+title: Refine an existing interface
+added: 2026-12-05
+summary: Diagnoses an existing screen against its main task, makes scoped refinements, and rechecks the same view and interaction.
+useWhen: An existing interface feels generic, cluttered, or awkward and you want concrete fixes or a scoped polish pass.
+tags: [design, design-review, ux]
+hosts: [any]
+experimental: true
+rating:
+  rubric: human-v1
+  dimensions:
+    value: 3
+    dependability: 2
+    cognitiveEase: 3
+    control: 4
+    adoption: 3
+    compatibility: 3
+    upkeep: 4
+  context: Developers and designers refining an existing web or native screen within an established product.
+  baseline: Direct frontend polish using the product's existing conventions and available browser or device tools.
+  review: docs/reviews/2026-12-05-refine-interface.md
+  evidence: reviewed
+  reviewed: 2026-12-05
+  notes: The workflow ties changes to observed task friction and verifies them under comparable conditions. Runtime coverage depends on available tools, states and data.
+source:
+  kind: adapted
+  license: MIT
+  author: Agentic Catalog contributors
+  notes: Independently written workflow informed by unslop-anything's task-first review and targeted treatment.
+inspiredBy:
+  - title: Erkam Yaman's unslop-anything
+    url: https://github.com/erkamyaman/unslop-anything/tree/26eb8bef4d701793f81ba5ed744ee8870d7418a1/skills/unslop-anything
+overlap: UX Critique offers a deeper evidence-based diagnosis. Interface Review focuses on regressions introduced by a change. Impeccable offers a broader engine-backed refinement system, and Novel Design develops new visual directions. This entry guides a scoped before-and-after pass using available project tools.
+related: [ux-critique, interface-review, impeccable, novel-design, human-interface-design]

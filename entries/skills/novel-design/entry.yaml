@@ -20,9 +20,9 @@ rating:
     upkeep: 4
   context: Designers and developers making a visual direction decision for an interface, page, deck, campaign, or identity.
   baseline: Host frontend-design guidance or a direct request for a distinctive design using the same brief and assets.
-  review: docs/reviews/2026-11-21-novel-design.md
+  review: docs/reviews/2026-12-05-novel-design.md
   evidence: reviewed
-  reviewed: 2026-11-21
+  reviewed: 2026-12-05
   notes: Concrete material and comparable sketches make direction choices easier to inspect. Novelty and usability depend on the brief and the execution. Author review only.
 source:
   kind: adapted
@@ -35,5 +35,7 @@ inspiredBy:
   - title: SpellbourneDZ’s UI Art Direction
   - title: LangChain’s Brand Design
   - title: Paul Bakaus’s Impeccable bolder guide
+  - title: mankidev's antialgorithm
+    url: https://github.com/mankidev/antialgorithm/blob/573a3f0d07f40d5ed36ca72d6e36a3149e4edd59/SKILL.md
 overlap: Host frontend-design and the catalog’s frontend-design entry cover distinctive aesthetics and visual execution. Design Taste Frontend also develops subject-specific concepts and Impeccable explores variants and adjusts emphasis. This skill focuses on deriving an organizing idea from project material, borrowing a principle from a reference, and testing whether the idea carries through to the applied design. Design DNA is suited to transferring a supplied reference’s visual language into new work.
 related: [frontend-design, design-taste-frontend, impeccable, design-dna]

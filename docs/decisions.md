@@ -562,3 +562,9 @@ The [follow-up scout](research/2026-11-21-catalog-scout.md) adds borrowing a com
 Adapt Antigravity's `/learn` as [Learn from this session](../entries/skills/learn/SKILL.md), an experimental skill. It checks current guidance and host conventions, proposes exact changes at the narrowest applicable scope, and waits for approval. The host can present the proposal as a review artifact or as Markdown in chat. A changed diff goes back for review before it is applied.
 
 Antigravity's built-in command covers the same task. The portable entry and browser prompt fill that role elsewhere and focus on current-session guidance edits. Retrospective covers broader project improvements, and Repo Retro reviews evidence across sessions. The [curator assessment](reviews/2026-11-23-learn.md) records the overlap and evidence level `reviewed`.
+
+## 72. Adapt three approaches to generic prose and design (2026-12-05)
+
+The [focused source review](research/2026-12-05-catalog-scout.md) identified three jobs. Add [Edit Prose](../entries/skills/edit-prose/SKILL.md) for revising a draft and comparing meaning in both directions. Add [Refine Interface](../entries/skills/refine-interface/SKILL.md) for a task-first diagnosis, scoped repair, and comparable recheck. [Novel Design](../entries/skills/novel-design/SKILL.md) now names the first plausible direction and tests whether its conventions earn their place.
+
+Use independently written, self-contained instructions and pin the upstream inspiration in each entry. The catalog payloads require no checker, install script, local history, or remote integration. The new entries are experimental. All three have evidence level `reviewed`.

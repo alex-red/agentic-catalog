@@ -14,6 +14,8 @@ If the brief is thin and the answer would change the direction, ask what people 
 
 ## Turn it into a design decision
 
+Name the first plausible direction and the convention it relies on. Keep the convention if it helps the audience, especially for familiar controls. Where it makes the design interchangeable, try a different organizing principle rooted in the brief. A new palette on the same generic layout rarely changes what the design communicates. Check that your alternative earns its place in this brief even if it worked well on a previous project.
+
 Choose one detail that expresses something the audience needs to understand. Extract a property you can reuse, such as a sequence, a physical relationship, a marking system, or a way of comparing information. If the obvious translation feels like a costume, look to a different field that solves a similar communication problem. Borrow one principle, such as how a timetable groups departures, and apply it to the project's own content.
 
 State the concept in one sentence that connects the source detail, a visible design choice, and what it helps the audience understand or do. Put the idea into the composition and a supporting choice where it earns its place. Concentrate the strongest expression where it helps the most. Use familiar controls and reading order for repeated or consequential tasks.
