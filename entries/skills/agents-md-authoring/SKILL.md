@@ -32,7 +32,7 @@ Always-loaded instructions cost context in every session, and measurements publi
 ## Audit an existing file
 
 1. Read it alongside the repository and mark each line as a command, convention, gotcha, boundary, or etiquette rule, or as removable.
-2. Check each command by running it, or flag it as unverified.
+2. Check each command against the script or config that defines it. Run it only where that's allowed (never a dev server or build unless asked); otherwise flag it as unverified.
 3. Propose removals and moves as a diff, and give one reason for each line. Apply only what the user approves.
 4. Move a rule that must hold every time into a hook, permission rule, or CI check rather than stronger wording. Emphasize at most one or two lines.
 
